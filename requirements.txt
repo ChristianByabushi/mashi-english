@@ -1,0 +1,10 @@
+datasets
+matplotlib
+numpy
+openpyxl
+pandas
+peft
+sacrebleu
+torch
+transformers
+wandb

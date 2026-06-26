@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+*.token
+
+# Experiment tracking
+wandb/
+mlruns/
+runs/
+logs/
+*.log
+
+# Data and generated artifacts
+data/
+datasets/
+mashi_english_corpus/
+*.zip
+*.tar
+*.tar.gz
+*.xlsx
+*.xls
+outputs/
+results/
+reports/generated/
+
+# Model artifacts and checkpoints
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+
+# Credentials from external tools
+kaggle.json
+.kaggle/
+
+# Notebook and editor artifacts
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
